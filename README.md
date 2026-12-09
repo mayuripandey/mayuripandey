@@ -1,23 +1,15 @@
 # 💫 About Me:
 I’m Mayuri Pandey, a Full-Stack AI Engineer and Data Scientist based in Germany, passionate about building intelligent, scalable, and production-ready AI systems.<br><br>
 
-My work spans Generative AI, Agentic AI, Machine Learning, Deep Learning, LLM-powered applications, advanced RAG architectures, intelligent document processing, recommendation systems, time-series forecasting, predictive analytics, and explainable AI.<br><br>
+My expertise spans Generative AI, Agentic AI, Machine Learning, Deep Learning, advanced RAG architectures, recommendation systems, time-series forecasting, and intelligent document processing.<br><br>
 
-I specialize in developing end-to-end AI solutions, from data engineering, experimentation, and model development to backend architecture, frontend integration, cloud deployment, evaluation, and production monitoring.<br><br>
+I build end-to-end AI solutions, combining software engineering, data science, system architecture, cloud technologies, and MLOps to transform complex business problems into practical products.<br><br>
 
-My technical ecosystem includes Python, SQL, JavaScript, FastAPI, React, LangChain, LangGraph, PyTorch, TensorFlow, Scikit-learn, PostgreSQL, MongoDB, Vector Databases, Spark, Databricks, and Snowflake.<br><br>
+🔭 My project experience includes AI screening agents, conversational analytics platforms, recommendation engines, demand forecasting, and behavioural analytics.<br><br>
 
-I also work with AWS, Azure, Docker, Kubernetes, MLflow, Terraform, Infrastructure as Code, GitHub Actions, CI/CD pipelines, MLOps, and scalable cloud-native architectures.<br><br>
+🌱 Currently exploring multi-agent systems, advanced retrieval architectures, MCP, LLM fine-tuning, and AI observability.<br><br>
 
-I’m particularly passionate about autonomous AI agents, ReAct architectures, tool calling, semantic search, advanced retrieval strategies, LLM evaluation, prompt engineering, hallucination mitigation, and building reliable AI systems that solve complex real-world business problems.<br><br>
-
-My project experience includes AI screening agents, conversational data analytics platforms, personalized recommendation engines, demand forecasting systems, behavioural analytics, and automated research applications.<br><br>
-
-🌱 Currently exploring advanced agentic workflows, multi-agent systems, Model Context Protocol (MCP), LLM fine-tuning, AI observability, and distributed AI architectures.<br><br>
-
-💡 I enjoy combining artificial intelligence, software engineering, system design, and analytical thinking to transform complex ideas into practical, impactful products.<br><br>
-
-🚀 Always curious. Always learning. Always building.<br>
+🚀 Always curious. Always learning. Always building.
 
 
 ## 🌐 Socials:
